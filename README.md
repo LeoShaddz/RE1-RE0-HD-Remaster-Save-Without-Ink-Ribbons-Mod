@@ -22,7 +22,7 @@ Keep in mind that this is optional, if you feel it makes the game too easy, simp
 3. Copy the .asi and .ini files into the "scripts" folder
 4. Done
 
-**RE1 Xbox 360 Version**:
+Xbox 360 Version:
 
 1. Your game must be in .xex format
 2. Extract the file "RE.HD.Remaster.X360.Save.Without.Ink.Ribbons.Mod.v1.0.zip"
